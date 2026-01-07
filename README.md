@@ -41,6 +41,6 @@ I am now not sure if this is handled automatically or not.
 
 ## Other things to keep in mind
 
-- You need to be always registered at 12 credits to maintain a full student status. For this you need to register each semester for the research credits. The name for this is 8xxx ? 
+- You need to be always registered at 12 credits to maintain a full student status. For this you need to register each semester for the research credits. The name for this goes from  8811 - 8818. (activité de recherche)  
 
 - 

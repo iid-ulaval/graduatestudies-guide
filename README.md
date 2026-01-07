@@ -32,6 +32,13 @@ There are some that you might qualify for so, be on the lookout for [these](http
 
 There are several to look out for. If you are an incoming student, you can apply for the IID's 7000 CAD one. 
 
+## International PhD students, tuition fee waiver
+
+This is very important. The PhD students pay the same tuition fees as the local students. 
+`https://www.bbaf.ulaval.ca/en/scholarships-bursaries/international-students/doctoral-program-funding/tuition-fee-exemption-scholarships/`
+
+I am now not sure if this is handled automatically or not. 
+
 ## Other things to keep in mind
 
 - You need to be always registered at 12 credits to maintain a full student status. For this you need to register each semester for the research credits. The name for this is 8xxx ? 

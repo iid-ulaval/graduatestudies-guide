@@ -12,7 +12,7 @@ This is how you register for the Mila classes. First you can create a demand (he
 
 ## Qual exam for Computer Science (IFT 8002) 
 
-On your first semester, you need to register for IFT-8002 if you are not already qualified. The options are described (here)[https://sitescours.monportail.ulaval.ca/contenu/public/ccd0mYyVUpeQlrn0KWNdN7TvPOuG5IKV2dhJKx1BGuc/IFT-8002_Exams.pdf]. 
+On your first semester, you need to register for IFT-8002 if you are not already qualified. The options are described [here](https://sitescours.monportail.ulaval.ca/contenu/public/ccd0mYyVUpeQlrn0KWNdN7TvPOuG5IKV2dhJKx1BGuc/IFT-8002_Exams.pdf). 
 
 ## Pre - proposal for CS (IFT 8003) 
 

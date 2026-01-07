@@ -1,13 +1,18 @@
-# Graduatestudies-guide for International Students 
+# Graduatestudies-guide for International Students working on Machine Learning (maintained by Cem Subakan) 
 
 Guide for graduate studies at Laval University, in particular in Computer Science and ECE. The guide also is also especially intended to help students who are doing their PhD / Masters in Mila. 
 
 ## Classes to take
 
-First all, you need to take three classes. The classes that are offered in English in Laval University are, Christian's ML class, and Cem's MLSP class. (I personally think there should be more offering, but hey this is what we got at the moment). Beyond that you can take Mila classes. You are allowed to take one class officially outside UL. The typical class that people tend to take is Aaron's representation class. But there are other excellent options as well. For the third class (assuming you go with one UL class in English + one Mila class), the option for the third class is for your advisor to write you a directed study class. 
+You need to take three classes. The classes that are offered in English in Laval University are, Christian's ML class, and Cem's MLSP class. (I personally think there should be more offerings, but hey this is what we got at the moment). Beyond that you can take Mila classes. You are allowed to take one class officially outside UL. The typical class that people tend to take is Aaron's representation class. But there are other excellent options as well. For the third class (assuming you go with one UL class in English + one Mila class), the option for the third class is for your advisor to write you a directed study class. 
 
+### BCI 
+
+This is how you register for the Mila classes. First you can create a demand (here)[https://aehe.bci-qc.ca/en]. And then you need to send an email to `aehe@reg.ulaval.ca`. You can also cc `tech.etudes.plt@fsg.ulaval.ca`.
 
 ## Qual exam for Computer Science (IFT 8002) 
+
+
 
 ## Pre - proposal for CS (IFT 8003) 
 
@@ -17,9 +22,15 @@ First all, you need to take three classes. The classes that are offered in Engli
 
 ## The faculty's ~5000 / year additional salary
 
+I am trying to find the pdf that talks about this, but I cannot. If someone has it please let me know. 
+
 ## IID scholarships 
 
+There are some that you might qualify for so, be on the lookout for [these](https://iid.ulaval.ca/bourses/). 
+
 ## Scholarship options
+
+There are several to look out for. If you are an incoming student, you can apply for the IID's 7000 CAD one. 
 
 ## Other things to keep in mind
 

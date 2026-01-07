@@ -12,7 +12,7 @@ This is how you register for the Mila classes. First you can create a demand (he
 
 ## Qual exam for Computer Science (IFT 8002) 
 
-
+On your first semester, you need to register for IFT-8002 if you are not already qualified. The options are described (here)[https://sitescours.monportail.ulaval.ca/contenu/public/ccd0mYyVUpeQlrn0KWNdN7TvPOuG5IKV2dhJKx1BGuc/IFT-8002_Exams.pdf]. 
 
 ## Pre - proposal for CS (IFT 8003) 
 
@@ -30,14 +30,13 @@ There are some that you might qualify for so, be on the lookout for [these](http
 
 ## Scholarship options
 
-There are several to look out for. If you are an incoming student, you can apply for the IID's 7000 CAD one. 
-
+There are several to look out for. If you are an incoming student, you can apply for the IID's 7000 CAD one. (as indicated on the list above) If not you can check the university scholarship page as well. Unfortunately the page is in French `https://repertoire.bbaf.ulaval.ca/`. 
 ## International PhD students, tuition fee waiver
 
 This is very important. The PhD students pay the same tuition fees as the local students. 
 `https://www.bbaf.ulaval.ca/en/scholarships-bursaries/international-students/doctoral-program-funding/tuition-fee-exemption-scholarships/`
 
-I am now not sure if this is handled automatically or not. 
+I am now not sure if this is handled automatically or not. Actually it seems you need to apply for it yourself, and continually renew it. This is very important step, so actively make sure this is in order. Don't hesitate to send multiple emails. 
 
 ## Other things to keep in mind
 
